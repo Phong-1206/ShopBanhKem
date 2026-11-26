@@ -1,0 +1,10 @@
+global using SweetCakeShop.Models.Api;
+global using SweetCakeShop.Models.Chat;
+global using SweetCakeShop.Models.ViewModels.Admin;
+global using SweetCakeShop.Models.ViewModels.Cart;
+global using SweetCakeShop.Models.ViewModels.Chat;
+global using SweetCakeShop.Models.ViewModels.Checkout;
+global using SweetCakeShop.Models.ViewModels.Customer;
+global using SweetCakeShop.Models.ViewModels.Home;
+global using SweetCakeShop.Models.ViewModels.Products;
+global using SweetCakeShop.Models.ViewModels.Revenue;

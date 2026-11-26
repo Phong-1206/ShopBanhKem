@@ -1,0 +1,11 @@
+using System.Collections.Generic;
+
+namespace SweetCakeShop.Models.ViewModels.Products
+{
+    public class ProductDetailsViewModel
+    {
+        public Product Product { get; set; } = null!;
+        public List<Product> SimilarProducts { get; set; } = new();
+        public List<ProductRecommendationViewModel> Recommendations { get; set; } = new();
+    }
+}
